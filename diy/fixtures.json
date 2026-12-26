@@ -1,0 +1,146 @@
+[
+  {
+    "name": "vrm0_0.vrm",
+    "sourceHeight": 1.759,
+    "sourceFloor": 0.0,
+    "correctionDegrees": -0.0,
+    "finalHeight": 1.6,
+    "finalFloor": 0.0,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 4,
+    "springEntries": 1,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 335660
+  },
+  {
+    "name": "vrm0_1.vrm",
+    "sourceHeight": 1.31925,
+    "sourceFloor": -0.1575,
+    "correctionDegrees": 0.0,
+    "finalHeight": 1.6,
+    "finalFloor": -0.0,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 4,
+    "springEntries": 1,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 335700
+  },
+  {
+    "name": "vrm1_0.vrm",
+    "sourceHeight": 1.759,
+    "sourceFloor": 0.0,
+    "correctionDegrees": 180.0,
+    "finalHeight": 1.6,
+    "finalFloor": 0.0,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 4,
+    "springEntries": 2,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 335408
+  },
+  {
+    "name": "vrm1_1.vrm",
+    "sourceHeight": 1.31925,
+    "sourceFloor": -0.1575,
+    "correctionDegrees": 180.0,
+    "finalHeight": 1.6,
+    "finalFloor": -0.0,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 4,
+    "springEntries": 2,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 335452
+  },
+  {
+    "name": "mixamo_0.glb",
+    "sourceHeight": 1.759,
+    "sourceFloor": 0.0,
+    "correctionDegrees": 180.0,
+    "finalHeight": 1.6,
+    "finalFloor": 0.0,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 0,
+    "springEntries": 0,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 201660
+  },
+  {
+    "name": "mixamo_1.glb",
+    "sourceHeight": 175.89999,
+    "sourceFloor": -21.0,
+    "correctionDegrees": -90.0,
+    "finalHeight": 1.6,
+    "finalFloor": 1e-07,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 0,
+    "springEntries": 0,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 201672
+  },
+  {
+    "name": "rigify_0.glb",
+    "sourceHeight": 1.759,
+    "sourceFloor": 0.0,
+    "correctionDegrees": 180.0,
+    "finalHeight": 1.6,
+    "finalFloor": 0.0,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 0,
+    "springEntries": 0,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 201552
+  },
+  {
+    "name": "rigify_1.glb",
+    "sourceHeight": 0.01759,
+    "sourceFloor": -0.0021,
+    "correctionDegrees": 145.0,
+    "finalHeight": 1.59999,
+    "finalFloor": -3.5e-06,
+    "armsDown": [
+      58.0,
+      58.0
+    ],
+    "sockets": 6,
+    "morphBinds": 0,
+    "springEntries": 0,
+    "finiteFrames": 120,
+    "triangles": 5376,
+    "fileBytes": 201960
+  }
+]

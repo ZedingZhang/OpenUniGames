@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DefineConstants>UNITY_EDITOR</DefineConstants>
+    <Assets>$(OPENUNIGAMES_ASSETS)</Assets>
+    <JsonDll>$(UNITY_NEWTONSOFT_DLL)</JsonDll>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Assets)/Embodiment/ActorManifest.cs" />
+    <Compile Include="$(Assets)/DIY/DiyManifest.cs;$(Assets)/DIY/DiyValidator.cs;$(Assets)/DIY/DiyPeerSync.cs;$(Assets)/DIY/Hunyuan*.cs;$(Assets)/DIY/AvatarGeometry.cs;$(Assets)/DIY/AvatarImportReport.cs" />
+    <Reference Include="$(JsonDll)" />
+    <None Include="$(Assets)/DIY/Resources/DiyConfigZh.json" Link="config.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(Assets)/Embodiment/Resources/Models3D/naiwa_classic.bytes" Link="sample.glb" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

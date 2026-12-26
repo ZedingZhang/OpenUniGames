@@ -1,0 +1,61 @@
+PASS absent callback (text) / 0 sends
+PASS absent callback (image) / 0 sends
+PASS missing or malformed credential 2 / 0 sends
+PASS missing or malformed credential 3 / 0 sends
+PASS missing or malformed credential 4 / 0 sends
+PASS missing or malformed credential 5 / 0 sends
+PASS missing or malformed credential 6 / 0 sends
+PASS missing or malformed credential 7 / 0 sends
+PASS missing or malformed credential 8 / 0 sends
+PASS invalid origin 9 / 0 sends
+PASS invalid origin 10 / 0 sends
+PASS invalid origin 11 / 0 sends
+PASS invalid origin 12 / 0 sends
+PASS invalid origin 13 / 0 sends
+PASS invalid origin 14 / 0 sends
+PASS invalid origin 15 / 0 sends
+PASS invalid gateway path 16 / 0 sends
+PASS invalid gateway path 17 / 0 sends
+PASS invalid gateway path 18 / 0 sends
+PASS invalid gateway path 19 / 0 sends
+PASS invalid gateway path 20 / 0 sends
+PASS invalid gateway path 21 / 0 sends
+PASS missing prompt and image / 0 sends
+PASS invalid package / 0 sends
+PASS cancel token before review / 0 sends
+PASS cancel token during review / 0 sends
+PASS unavailable or nonlocal image 26 / 0 sends
+PASS unavailable or nonlocal image 27 / 0 sends
+PASS unavailable or nonlocal image 28 / 0 sends
+PASS unavailable or nonlocal image 29 / 0 sends
+PASS unavailable or nonlocal image 30 / 0 sends
+PASS unavailable or nonlocal image 31 / 0 sends
+PASS bad image 32 / 0 sends
+PASS bad image 33 / 0 sends
+PASS bad image 34 / 0 sends
+PASS bad image 35 / 0 sends
+PASS oversize dimensions / 0 sends
+PASS rejected photo / 0 sends
+PASS rejected text / 0 sends
+PASS JPEG header walk
+PASS PNG dimension check
+PASS 5,000 truncated/random JPEG marker walks
+PASS no network while awaiting reviewed payload
+PASS valid avatar, request frozen through confirmation / installed
+PASS gateway-only credential, anonymous artifact fetch
+PASS only reviewed prompt and image, no file path or key in body
+PASS poll carries job id only
+PASS no consent flag, prompt, key or image in package
+PASS generated upload has a local-only manifest
+PASS private package excluded from catalog and direct LAN offers
+PASS legacy manifest still shareable
+PASS legacy package loopback roundtrip
+PASS revoked cached offer blocked across loopback
+PASS duplicate slug / 0 sends
+PASS existing package unchanged
+PASS no reuse after prior success / 0 sends
+PASS invalid topology blocked, no staging directory or catalog entry
+PASS rate-limited submit never replayed or echoed
+PASS redirect declined
+PASS text-only explicit opt-in
+PASS 60 checks, 41 blocked before transport. Gateway and codec mocked, LAN tested over loopback.
