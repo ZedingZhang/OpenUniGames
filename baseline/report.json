@@ -1,0 +1,250 @@
+{
+  "blender": "5.3.1",
+  "lod": 0,
+  "platform": "desktop",
+  "assets": [
+    {
+      "file": "cat_orange.bytes",
+      "metrics": {
+        "bytes": 830752,
+        "triangles": 13790,
+        "draws": 1,
+        "vertices": 11746,
+        "joints": 12,
+        "min_y_m": 1.2512860081415056e-08,
+        "height_m": 0.6800001859664917,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 3
+      },
+      "issues": [
+        "triangles 13790 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "cat_orange.png"
+    },
+    {
+      "file": "cat_teal.bytes",
+      "metrics": {
+        "bytes": 828680,
+        "triangles": 13790,
+        "draws": 1,
+        "vertices": 12222,
+        "joints": 12,
+        "min_y_m": 4.4772477281185274e-08,
+        "height_m": 0.6799999475479126,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 6
+      },
+      "issues": [
+        "triangles 13790 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "cat_teal.png"
+    },
+    {
+      "file": "cat_snow.bytes",
+      "metrics": {
+        "bytes": 912820,
+        "triangles": 13790,
+        "draws": 1,
+        "vertices": 13588,
+        "joints": 12,
+        "min_y_m": 1.2047596698039342e-08,
+        "height_m": 0.6800000071525574,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 1
+      },
+      "issues": [
+        "triangles 13790 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "cat_snow.png"
+    },
+    {
+      "file": "cat_inkwell.bytes",
+      "metrics": {
+        "bytes": 844904,
+        "triangles": 13790,
+        "draws": 1,
+        "vertices": 11968,
+        "joints": 12,
+        "min_y_m": 1.5290702037873416e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 11,
+        "non_manifold_edges": 98
+      },
+      "issues": [
+        "triangles 13790 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "cat_inkwell.png"
+    },
+    {
+      "file": "naiwa_classic.bytes",
+      "metrics": {
+        "bytes": 2309056,
+        "triangles": 21670,
+        "draws": 1,
+        "vertices": 15063,
+        "joints": 9,
+        "min_y_m": -5.412802650539561e-09,
+        "height_m": 0.9200000166893005,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 3
+      },
+      "issues": [
+        "triangles 21670 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "naiwa_classic.png"
+    },
+    {
+      "file": "naiwa_naidan.bytes",
+      "metrics": {
+        "bytes": 2037140,
+        "triangles": 21670,
+        "draws": 1,
+        "vertices": 13952,
+        "joints": 9,
+        "min_y_m": -3.12333980900803e-09,
+        "height_m": 0.7200000286102295,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 1
+      },
+      "issues": [
+        "triangles 21670 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "naiwa_naidan.png"
+    },
+    {
+      "file": "naiwa_youth.bytes",
+      "metrics": {
+        "bytes": 1908300,
+        "triangles": 21670,
+        "draws": 1,
+        "vertices": 14072,
+        "joints": 9,
+        "min_y_m": 8.4173485959127e-09,
+        "height_m": 0.7600001096725464,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 1
+      },
+      "issues": [
+        "triangles 21670 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "naiwa_youth.png"
+    },
+    {
+      "file": "naiwa_dapper.bytes",
+      "metrics": {
+        "bytes": 3262612,
+        "triangles": 21670,
+        "draws": 1,
+        "vertices": 20848,
+        "joints": 9,
+        "min_y_m": 7.791100209431079e-09,
+        "height_m": 0.940000057220459,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 82
+      },
+      "issues": [
+        "triangles 21670 > 12000 (desktop LOD0)",
+        "bytes 3262612 > 3145728 (desktop LOD0)"
+      ],
+      "sheet": "naiwa_dapper.png"
+    },
+    {
+      "file": "matcha_cat.bytes",
+      "metrics": {
+        "bytes": 2609464,
+        "triangles": 19700,
+        "draws": 1,
+        "vertices": 16198,
+        "joints": 12,
+        "min_y_m": 1.3461622927479766e-09,
+        "height_m": 0.6800000071525574,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 13
+      },
+      "issues": [
+        "triangles 19700 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "matcha_cat.png"
+    },
+    {
+      "file": "naiwa_naishu.bytes",
+      "metrics": {
+        "bytes": 2301520,
+        "triangles": 21670,
+        "draws": 1,
+        "vertices": 15259,
+        "joints": 9,
+        "min_y_m": -3.9403243334845683e-08,
+        "height_m": 0.7200000882148743,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 7
+      },
+      "issues": [
+        "triangles 21670 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "naiwa_naishu.png"
+    },
+    {
+      "file": "naiwa_naidou.bytes",
+      "metrics": {
+        "bytes": 1135800,
+        "triangles": 33936,
+        "draws": 1,
+        "vertices": 17334,
+        "joints": 9,
+        "min_y_m": 0.0001413359714206308,
+        "height_m": 0.6194143295288086,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 54,
+        "non_manifold_edges": 230
+      },
+      "issues": [
+        "triangles 33936 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "naiwa_naidou.png"
+    },
+    {
+      "file": "naiwa_naifen.bytes",
+      "metrics": {
+        "bytes": 2389068,
+        "triangles": 21670,
+        "draws": 1,
+        "vertices": 15263,
+        "joints": 9,
+        "min_y_m": -1.1146305212150764e-08,
+        "height_m": 0.9200000166893005,
+        "texture_px": 1024
+      },
+      "defects": {
+        "flipped_normals": 8
+      },
+      "issues": [
+        "triangles 21670 > 12000 (desktop LOD0)"
+      ],
+      "sheet": "naiwa_naifen.png"
+    }
+  ]
+}
