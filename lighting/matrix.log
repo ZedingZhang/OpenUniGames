@@ -1,0 +1,14 @@
+NVIDIA GeForce RTX 3060/PCIe/SSE2 4.3.0 NVIDIA 610.88
+ES3 compatibility True
+dxil Base 8 total pairs passed
+dxil Add 22 total pairs passed
+dxil Shadow 28 total pairs passed
+glsl Base 36 total pairs passed
+glsl Add 50 total pairs passed
+glsl Shadow 56 total pairs passed
+es Base 64 total pairs passed
+es Add 78 total pairs passed
+es Shadow 84 total pairs passed
+msl Base 92 total pairs passed
+msl Add 106 total pairs passed
+msl Shadow 112 total pairs passed

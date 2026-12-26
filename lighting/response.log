@@ -1,0 +1,4 @@
+NVIDIA GeForce RTX 3060/PCIe/SSE2 4.3.0 NVIDIA 610.88
+ES3 compatibility True
+12 GPU assertions passed
+Increasing highlight widths [np.float64(3.42), np.float64(4.27), np.float64(8.55), np.float64(18.8), np.float64(43.59)]

@@ -1,0 +1,254 @@
+[
+  {
+    "file": "cat_inkwell.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 379,
+    "min_area_coefficient": 0.029981
+  },
+  {
+    "file": "cat_orange.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 397,
+    "min_area_coefficient": 0.029957
+  },
+  {
+    "file": "cat_snow.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 392,
+    "min_area_coefficient": 0.029981
+  },
+  {
+    "file": "cat_teal.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 401,
+    "min_area_coefficient": 0.029955
+  },
+  {
+    "file": "matcha_cat.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 403,
+    "min_area_coefficient": 0.029987
+  },
+  {
+    "file": "naiwa_classic.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 385,
+    "min_area_coefficient": 0.029912
+  },
+  {
+    "file": "naiwa_dapper.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 404,
+    "min_area_coefficient": 0.029997
+  },
+  {
+    "file": "naiwa_naidan.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 413,
+    "min_area_coefficient": 0.029987
+  },
+  {
+    "file": "naiwa_naidou.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 369,
+    "min_area_coefficient": 0.029997
+  },
+  {
+    "file": "naiwa_naifen.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 385,
+    "min_area_coefficient": 0.029967
+  },
+  {
+    "file": "naiwa_naishu.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 369,
+    "min_area_coefficient": 0.029995
+  },
+  {
+    "file": "naiwa_youth.glb",
+    "shapes": [
+      "Blink_L",
+      "Blink_R",
+      "Smile",
+      "BellyLaugh",
+      "SideGlance",
+      "ShockPanic",
+      "WinkTongue",
+      "PuffedAngry",
+      "MartialFocus",
+      "MouthOpen",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "LookDown"
+    ],
+    "moving_vertices": 339,
+    "min_area_coefficient": 0.029997
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "name": "naiwa_classic",
+    "version": 0,
+    "condition": "Noon",
+    "mean_y": 0.717,
+    "p10_y": 0.49,
+    "p95_y": 0.956,
+    "clip_percent": 33.579,
+    "peak": 1.124
+  },
+  {
+    "name": "cat_snow",
+    "version": 0,
+    "condition": "Noon",
+    "mean_y": 0.879,
+    "p10_y": 0.602,
+    "p95_y": 1.086,
+    "clip_percent": 38.11,
+    "peak": 1.134
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 0,
+    "condition": "Noon",
+    "mean_y": 0.41,
+    "p10_y": 0.162,
+    "p95_y": 1.01,
+    "clip_percent": 9.482,
+    "peak": 1.119
+  },
+  {
+    "name": "naiwa_classic",
+    "version": 0,
+    "condition": "Sunset",
+    "mean_y": 0.554,
+    "p10_y": 0.411,
+    "p95_y": 0.746,
+    "clip_percent": 13.204,
+    "peak": 1.179
+  },
+  {
+    "name": "cat_snow",
+    "version": 0,
+    "condition": "Sunset",
+    "mean_y": 0.688,
+    "p10_y": 0.529,
+    "p95_y": 0.937,
+    "clip_percent": 14.733,
+    "peak": 1.213
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 0,
+    "condition": "Sunset",
+    "mean_y": 0.308,
+    "p10_y": 0.116,
+    "p95_y": 0.765,
+    "clip_percent": 0.962,
+    "peak": 1.197
+  },
+  {
+    "name": "naiwa_classic",
+    "version": 0,
+    "condition": "Evening",
+    "mean_y": 0.42,
+    "p10_y": 0.323,
+    "p95_y": 0.566,
+    "clip_percent": 0.0,
+    "peak": 0.815
+  },
+  {
+    "name": "cat_snow",
+    "version": 0,
+    "condition": "Evening",
+    "mean_y": 0.541,
+    "p10_y": 0.412,
+    "p95_y": 0.676,
+    "clip_percent": 0.0,
+    "peak": 0.891
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 0,
+    "condition": "Evening",
+    "mean_y": 0.248,
+    "p10_y": 0.103,
+    "p95_y": 0.611,
+    "clip_percent": 0.0,
+    "peak": 0.819
+  },
+  {
+    "name": "naiwa_classic",
+    "version": 0,
+    "condition": "ClubStudio",
+    "mean_y": 0.978,
+    "p10_y": 0.614,
+    "p95_y": 1.364,
+    "clip_percent": 85.51,
+    "peak": 2.031
+  },
+  {
+    "name": "cat_snow",
+    "version": 0,
+    "condition": "ClubStudio",
+    "mean_y": 1.206,
+    "p10_y": 0.746,
+    "p95_y": 1.764,
+    "clip_percent": 86.22,
+    "peak": 2.123
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 0,
+    "condition": "ClubStudio",
+    "mean_y": 0.546,
+    "p10_y": 0.194,
+    "p95_y": 1.431,
+    "clip_percent": 26.707,
+    "peak": 1.899
+  },
+  {
+    "name": "naiwa_classic",
+    "version": 1,
+    "condition": "Noon",
+    "mean_y": 0.653,
+    "p10_y": 0.413,
+    "p95_y": 0.886,
+    "clip_percent": 0.0,
+    "peak": 0.955
+  },
+  {
+    "name": "cat_snow",
+    "version": 1,
+    "condition": "Noon",
+    "mean_y": 0.769,
+    "p10_y": 0.496,
+    "p95_y": 0.941,
+    "clip_percent": 0.0,
+    "peak": 0.958
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 1,
+    "condition": "Noon",
+    "mean_y": 0.368,
+    "p10_y": 0.134,
+    "p95_y": 0.919,
+    "clip_percent": 0.0,
+    "peak": 0.952
+  },
+  {
+    "name": "naiwa_classic",
+    "version": 1,
+    "condition": "Sunset",
+    "mean_y": 0.51,
+    "p10_y": 0.362,
+    "p95_y": 0.702,
+    "clip_percent": 0.0,
+    "peak": 0.96
+  },
+  {
+    "name": "cat_snow",
+    "version": 1,
+    "condition": "Sunset",
+    "mean_y": 0.614,
+    "p10_y": 0.443,
+    "p95_y": 0.869,
+    "clip_percent": 0.0,
+    "peak": 0.963
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 1,
+    "condition": "Sunset",
+    "mean_y": 0.277,
+    "p10_y": 0.104,
+    "p95_y": 0.69,
+    "clip_percent": 0.0,
+    "peak": 0.962
+  },
+  {
+    "name": "naiwa_classic",
+    "version": 1,
+    "condition": "Evening",
+    "mean_y": 0.413,
+    "p10_y": 0.284,
+    "p95_y": 0.58,
+    "clip_percent": 0.0,
+    "peak": 0.858
+  },
+  {
+    "name": "cat_snow",
+    "version": 1,
+    "condition": "Evening",
+    "mean_y": 0.518,
+    "p10_y": 0.338,
+    "p95_y": 0.7,
+    "clip_percent": 0.0,
+    "peak": 0.94
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 1,
+    "condition": "Evening",
+    "mean_y": 0.241,
+    "p10_y": 0.093,
+    "p95_y": 0.619,
+    "clip_percent": 0.0,
+    "peak": 0.909
+  },
+  {
+    "name": "naiwa_classic",
+    "version": 1,
+    "condition": "ClubStudio",
+    "mean_y": 0.509,
+    "p10_y": 0.383,
+    "p95_y": 0.671,
+    "clip_percent": 0.0,
+    "peak": 0.931
+  },
+  {
+    "name": "cat_snow",
+    "version": 1,
+    "condition": "ClubStudio",
+    "mean_y": 0.623,
+    "p10_y": 0.469,
+    "p95_y": 0.807,
+    "clip_percent": 0.0,
+    "peak": 0.959
+  },
+  {
+    "name": "cat_inkwell",
+    "version": 1,
+    "condition": "ClubStudio",
+    "mean_y": 0.287,
+    "p10_y": 0.113,
+    "p95_y": 0.706,
+    "clip_percent": 0.0,
+    "peak": 0.85
+  }
+]
