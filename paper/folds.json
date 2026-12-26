@@ -1,0 +1,163 @@
+{
+  "ClassmateDeer": {
+    "before": {
+      "tris": 7312,
+      "vertices": 13308,
+      "height": 1.1227,
+      "floor": 0.001
+    },
+    "after": {
+      "tris": 7820,
+      "vertices": 14376,
+      "height": 1.1227,
+      "floor": 0.0
+    },
+    "changed": [
+      "BootL",
+      "BootR",
+      "Coat",
+      "Grip",
+      "Hood",
+      "Loose"
+    ]
+  },
+  "ClassmateFox": {
+    "before": {
+      "tris": 4360,
+      "vertices": 8318,
+      "height": 1.087,
+      "floor": 0.001
+    },
+    "after": {
+      "tris": 5018,
+      "vertices": 9668,
+      "height": 1.087,
+      "floor": 0.0
+    },
+    "changed": [
+      "BootL",
+      "BootR",
+      "Coat",
+      "Grip",
+      "Hood",
+      "Loose",
+      "Crest"
+    ]
+  },
+  "ClassmateLion": {
+    "before": {
+      "tris": 10528,
+      "vertices": 18768,
+      "height": 1.111,
+      "floor": 0.001
+    },
+    "after": {
+      "tris": 11040,
+      "vertices": 19876,
+      "height": 1.111,
+      "floor": 0.0
+    },
+    "changed": [
+      "BootL",
+      "BootR",
+      "Coat",
+      "Grip",
+      "Hood",
+      "Loose"
+    ]
+  },
+  "ClassmateLotus": {
+    "before": {
+      "tris": 7928,
+      "vertices": 15422,
+      "height": 1.1194,
+      "floor": 0.001
+    },
+    "after": {
+      "tris": 9024,
+      "vertices": 17546,
+      "height": 1.1194,
+      "floor": 0.0
+    },
+    "changed": [
+      "BootL",
+      "BootR",
+      "Coat",
+      "Flair",
+      "Grip",
+      "Hood",
+      "Loose"
+    ]
+  },
+  "ClassmatePanda": {
+    "before": {
+      "tris": 5652,
+      "vertices": 10162,
+      "height": 1.0964,
+      "floor": 0.001
+    },
+    "after": {
+      "tris": 6084,
+      "vertices": 11118,
+      "height": 1.0964,
+      "floor": 0.0
+    },
+    "changed": [
+      "BootL",
+      "BootR",
+      "Coat",
+      "Grip",
+      "Hood",
+      "Loose"
+    ]
+  },
+  "ClassmatePilot": {
+    "before": {
+      "tris": 6592,
+      "vertices": 12038,
+      "height": 1.128,
+      "floor": 0.001
+    },
+    "after": {
+      "tris": 7232,
+      "vertices": 13498,
+      "height": 1.128,
+      "floor": 0.0
+    },
+    "changed": [
+      "BootL",
+      "BootR",
+      "Coat",
+      "Grip",
+      "Hood",
+      "Loose"
+    ]
+  },
+  "Student": {
+    "before": {
+      "tris": 2183,
+      "vertices": 6549,
+      "height": 1.1022,
+      "floor": 0.012
+    },
+    "after": {
+      "tris": 4648,
+      "vertices": 10404,
+      "height": 1.104,
+      "floor": 0.0
+    },
+    "changed": [
+      "Folded shoe 0",
+      "Folded shoe 1",
+      "Jade overcoat",
+      "Book ribbon",
+      "Folded scarf",
+      "Lantern sleeve",
+      "Loose sleeve",
+      "Paper backpack",
+      "Student cap and hair",
+      "Folded ginkgo pin",
+      "Ink eyes"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "blender": "5.3.1",
+  "lod": 0,
+  "platform": "webgl",
+  "assets": [
+    {
+      "file": "student_ajian.bytes",
+      "metrics": {
+        "bytes": 495040,
+        "triangles": 3926,
+        "vertices": 7454,
+        "draws": 1,
+        "joints": 18,
+        "min_y_m": -1.4844411566627969e-07,
+        "height_m": 1.100000023841858,
+        "texture_px": 256
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "motion/Ajian3D.png",
+      "benchmark": {
+        "source": {
+          "bytes": 495040,
+          "triangles": 3926,
+          "import_ms": 49.994,
+          "pose_ms": 0.35
+        }
+      }
+    }
+  ]
+}
