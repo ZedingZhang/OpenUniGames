@@ -1,0 +1,295 @@
+{
+  "blender": "5.3.1",
+  "lod": 0,
+  "platform": "webgl",
+  "assets": [
+    {
+      "file": "cat_inkwell.glb",
+      "metrics": {
+        "bytes": 469580,
+        "triangles": 10848,
+        "vertices": 6054,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -8.600551382187405e-10,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "cat_inkwell.png",
+      "benchmark": {
+        "source": {
+          "bytes": 469580,
+          "triangles": 10848,
+          "import_ms": 45.289,
+          "pose_ms": 0.467
+        }
+      }
+    },
+    {
+      "file": "cat_orange.glb",
+      "metrics": {
+        "bytes": 488720,
+        "triangles": 10848,
+        "vertices": 6054,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 3.5470986148311567e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "cat_orange.png",
+      "benchmark": {
+        "source": {
+          "bytes": 488720,
+          "triangles": 10848,
+          "import_ms": 47.175,
+          "pose_ms": 0.358
+        }
+      }
+    },
+    {
+      "file": "cat_snow.glb",
+      "metrics": {
+        "bytes": 499400,
+        "triangles": 11328,
+        "vertices": 6362,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 5.680602654933864e-10,
+        "height_m": 0.6800001859664917,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "cat_snow.png",
+      "benchmark": {
+        "source": {
+          "bytes": 499400,
+          "triangles": 11328,
+          "import_ms": 86.774,
+          "pose_ms": 0.563
+        }
+      }
+    },
+    {
+      "file": "cat_teal.glb",
+      "metrics": {
+        "bytes": 517764,
+        "triangles": 10848,
+        "vertices": 6054,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -3.503867418430673e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "cat_teal.png",
+      "benchmark": {
+        "source": {
+          "bytes": 517764,
+          "triangles": 10848,
+          "import_ms": 65.668,
+          "pose_ms": 0.449
+        }
+      }
+    },
+    {
+      "file": "matcha_cat.glb",
+      "metrics": {
+        "bytes": 478776,
+        "triangles": 10736,
+        "vertices": 5997,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -1.2226978540752498e-08,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "matcha_cat.png",
+      "benchmark": {
+        "source": {
+          "bytes": 478776,
+          "triangles": 10736,
+          "import_ms": 55.98,
+          "pose_ms": 0.576
+        }
+      }
+    },
+    {
+      "file": "naiwa_classic.glb",
+      "metrics": {
+        "bytes": 393384,
+        "triangles": 9208,
+        "vertices": 5082,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -1.3268488530115974e-09,
+        "height_m": 0.9200000166893005,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "naiwa_classic.png",
+      "benchmark": {
+        "source": {
+          "bytes": 393384,
+          "triangles": 9208,
+          "import_ms": 41.29,
+          "pose_ms": 0.416
+        }
+      }
+    },
+    {
+      "file": "naiwa_dapper.glb",
+      "metrics": {
+        "bytes": 502116,
+        "triangles": 10940,
+        "vertices": 6065,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": 1.323695819621662e-08,
+        "height_m": 0.9400001764297485,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "naiwa_dapper.png",
+      "benchmark": {
+        "source": {
+          "bytes": 502116,
+          "triangles": 10940,
+          "import_ms": 48.056,
+          "pose_ms": 0.451
+        }
+      }
+    },
+    {
+      "file": "naiwa_naidan.glb",
+      "metrics": {
+        "bytes": 372432,
+        "triangles": 9444,
+        "vertices": 5003,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": 0.0,
+        "height_m": 0.7200000286102295,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "naiwa_naidan.png",
+      "benchmark": {
+        "source": {
+          "bytes": 372432,
+          "triangles": 9444,
+          "import_ms": 33.706,
+          "pose_ms": 0.252
+        }
+      }
+    },
+    {
+      "file": "naiwa_naidou.glb",
+      "metrics": {
+        "bytes": 435488,
+        "triangles": 10936,
+        "vertices": 5869,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -2.632478768305191e-08,
+        "height_m": 0.6200001239776611,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "naiwa_naidou.png",
+      "benchmark": {
+        "source": {
+          "bytes": 435488,
+          "triangles": 10936,
+          "import_ms": 45.918,
+          "pose_ms": 0.354
+        }
+      }
+    },
+    {
+      "file": "naiwa_naifen.glb",
+      "metrics": {
+        "bytes": 394840,
+        "triangles": 9320,
+        "vertices": 5139,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -3.7541873609825416e-08,
+        "height_m": 0.9200000762939453,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "naiwa_naifen.png",
+      "benchmark": {
+        "source": {
+          "bytes": 394840,
+          "triangles": 9320,
+          "import_ms": 42.314,
+          "pose_ms": 0.448
+        }
+      }
+    },
+    {
+      "file": "naiwa_naishu.glb",
+      "metrics": {
+        "bytes": 448720,
+        "triangles": 10900,
+        "vertices": 6084,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -1.2414934857929438e-08,
+        "height_m": 0.7200000286102295,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "naiwa_naishu.png",
+      "benchmark": {
+        "source": {
+          "bytes": 448720,
+          "triangles": 10900,
+          "import_ms": 49.319,
+          "pose_ms": 0.533
+        }
+      }
+    },
+    {
+      "file": "naiwa_youth.glb",
+      "metrics": {
+        "bytes": 387412,
+        "triangles": 9380,
+        "vertices": 5166,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -5.026979721378666e-08,
+        "height_m": 0.7600000500679016,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": [],
+      "sheet": "naiwa_youth.png",
+      "benchmark": {
+        "source": {
+          "bytes": 387412,
+          "triangles": 9380,
+          "import_ms": 43.156,
+          "pose_ms": 0.394
+        }
+      }
+    }
+  ]
+}

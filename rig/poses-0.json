@@ -1,0 +1,562 @@
+[
+  {
+    "file": "LOD0/cat_inkwell.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.96936,
+        "stretch_p995": 1.10627,
+        "stretch_max": 1.78891
+      },
+      "A": {
+        "minimum_determinant": 0.99714,
+        "stretch_p995": 1.03656,
+        "stretch_max": 1.25414
+      },
+      "reach": {
+        "minimum_determinant": 0.9216,
+        "stretch_p995": 1.32742,
+        "stretch_max": 2.20612
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75006,
+        "stretch_p995": 1.633,
+        "stretch_max": 2.53086
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.58067,
+        "stretch_max": 2.75705
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.89967,
+        "stretch_max": 2.66124
+      },
+      "squat": {
+        "minimum_determinant": 0.70257,
+        "stretch_p995": 1.82858,
+        "stretch_max": 2.83005
+      },
+      "twist45": {
+        "minimum_determinant": 0.95316,
+        "stretch_p995": 1.40954,
+        "stretch_max": 1.77643
+      },
+      "look_up": {
+        "minimum_determinant": 0.92525,
+        "stretch_p995": 1.37391,
+        "stretch_max": 1.69075
+      }
+    }
+  },
+  {
+    "file": "LOD0/cat_orange.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.96871,
+        "stretch_p995": 1.11796,
+        "stretch_max": 1.94746
+      },
+      "A": {
+        "minimum_determinant": 0.99516,
+        "stretch_p995": 1.0511,
+        "stretch_max": 1.40407
+      },
+      "reach": {
+        "minimum_determinant": 0.92508,
+        "stretch_p995": 1.39418,
+        "stretch_max": 2.39199
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75,
+        "stretch_p995": 1.67825,
+        "stretch_max": 2.84454
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.58067,
+        "stretch_max": 2.75705
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.89967,
+        "stretch_max": 2.66124
+      },
+      "squat": {
+        "minimum_determinant": 0.70257,
+        "stretch_p995": 1.82858,
+        "stretch_max": 2.83005
+      },
+      "twist45": {
+        "minimum_determinant": 0.95323,
+        "stretch_p995": 1.39855,
+        "stretch_max": 1.82978
+      },
+      "look_up": {
+        "minimum_determinant": 0.92453,
+        "stretch_p995": 1.38178,
+        "stretch_max": 1.60406
+      }
+    }
+  },
+  {
+    "file": "LOD0/cat_snow.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.96923,
+        "stretch_p995": 1.11363,
+        "stretch_max": 1.80499
+      },
+      "A": {
+        "minimum_determinant": 0.95997,
+        "stretch_p995": 1.12308,
+        "stretch_max": 1.89655
+      },
+      "reach": {
+        "minimum_determinant": 0.96752,
+        "stretch_p995": 1.31283,
+        "stretch_max": 1.77575
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75147,
+        "stretch_p995": 1.60812,
+        "stretch_max": 2.52292
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.53713,
+        "stretch_max": 2.75705
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.88837,
+        "stretch_max": 2.66124
+      },
+      "squat": {
+        "minimum_determinant": 0.70257,
+        "stretch_p995": 1.81576,
+        "stretch_max": 2.83005
+      },
+      "twist45": {
+        "minimum_determinant": 0.9533,
+        "stretch_p995": 1.43552,
+        "stretch_max": 1.92975
+      },
+      "look_up": {
+        "minimum_determinant": 0.92476,
+        "stretch_p995": 1.37243,
+        "stretch_max": 1.66963
+      }
+    }
+  },
+  {
+    "file": "LOD0/cat_teal.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.96871,
+        "stretch_p995": 1.11796,
+        "stretch_max": 1.94746
+      },
+      "A": {
+        "minimum_determinant": 0.99516,
+        "stretch_p995": 1.0511,
+        "stretch_max": 1.40407
+      },
+      "reach": {
+        "minimum_determinant": 0.92508,
+        "stretch_p995": 1.39418,
+        "stretch_max": 2.39199
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75,
+        "stretch_p995": 1.67825,
+        "stretch_max": 2.84454
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.58067,
+        "stretch_max": 2.75705
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.89967,
+        "stretch_max": 2.66124
+      },
+      "squat": {
+        "minimum_determinant": 0.70257,
+        "stretch_p995": 1.82858,
+        "stretch_max": 2.83005
+      },
+      "twist45": {
+        "minimum_determinant": 0.95327,
+        "stretch_p995": 1.395,
+        "stretch_max": 1.71375
+      },
+      "look_up": {
+        "minimum_determinant": 0.92437,
+        "stretch_p995": 1.37898,
+        "stretch_max": 1.63695
+      }
+    }
+  },
+  {
+    "file": "LOD0/matcha_cat.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.96871,
+        "stretch_p995": 1.12388,
+        "stretch_max": 1.94746
+      },
+      "A": {
+        "minimum_determinant": 0.99516,
+        "stretch_p995": 1.05247,
+        "stretch_max": 1.40407
+      },
+      "reach": {
+        "minimum_determinant": 0.92508,
+        "stretch_p995": 1.3949,
+        "stretch_max": 2.39199
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75,
+        "stretch_p995": 1.67841,
+        "stretch_max": 2.84454
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.58092,
+        "stretch_max": 2.75705
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.89967,
+        "stretch_max": 2.66124
+      },
+      "squat": {
+        "minimum_determinant": 0.70257,
+        "stretch_p995": 1.83186,
+        "stretch_max": 2.83005
+      },
+      "twist45": {
+        "minimum_determinant": 0.95318,
+        "stretch_p995": 1.41178,
+        "stretch_max": 1.92186
+      },
+      "look_up": {
+        "minimum_determinant": 0.92512,
+        "stretch_p995": 1.38704,
+        "stretch_max": 1.68746
+      }
+    }
+  },
+  {
+    "file": "LOD0/naiwa_classic.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.9735,
+        "stretch_p995": 1.10359,
+        "stretch_max": 1.5688
+      },
+      "A": {
+        "minimum_determinant": 0.99893,
+        "stretch_p995": 1.02147,
+        "stretch_max": 1.11938
+      },
+      "reach": {
+        "minimum_determinant": 0.86311,
+        "stretch_p995": 1.23214,
+        "stretch_max": 2.23653
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75352,
+        "stretch_p995": 1.63402,
+        "stretch_max": 2.14697
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.66859,
+        "stretch_max": 3.03688
+      },
+      "seat": {
+        "minimum_determinant": 0.81422,
+        "stretch_p995": 1.94252,
+        "stretch_max": 2.93904
+      },
+      "squat": {
+        "minimum_determinant": 0.70254,
+        "stretch_p995": 1.87087,
+        "stretch_max": 3.11507
+      },
+      "twist45": {
+        "minimum_determinant": 0.95316,
+        "stretch_p995": 1.42134,
+        "stretch_max": 2.13673
+      },
+      "look_up": {
+        "minimum_determinant": 0.92652,
+        "stretch_p995": 1.45346,
+        "stretch_max": 1.65112
+      }
+    }
+  },
+  {
+    "file": "LOD0/naiwa_dapper.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.94259,
+        "stretch_p995": 1.136,
+        "stretch_max": 1.77076
+      },
+      "A": {
+        "minimum_determinant": 0.97684,
+        "stretch_p995": 1.08632,
+        "stretch_max": 1.50774
+      },
+      "reach": {
+        "minimum_determinant": 0.85203,
+        "stretch_p995": 1.18764,
+        "stretch_max": 2.17629
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75022,
+        "stretch_p995": 1.53227,
+        "stretch_max": 2.12456
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.6501,
+        "stretch_max": 2.98216
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.94049,
+        "stretch_max": 2.83911
+      },
+      "squat": {
+        "minimum_determinant": 0.70257,
+        "stretch_p995": 1.91569,
+        "stretch_max": 3.04208
+      },
+      "twist45": {
+        "minimum_determinant": 0.95317,
+        "stretch_p995": 1.3771,
+        "stretch_max": 1.93941
+      },
+      "look_up": {
+        "minimum_determinant": 0.92485,
+        "stretch_p995": 1.41048,
+        "stretch_max": 1.52546
+      }
+    }
+  },
+  {
+    "file": "LOD0/naiwa_naidan.glb",
+    "poses": {
+      "lean": {
+        "minimum_determinant": 0.95356,
+        "stretch_p995": 1.69234,
+        "stretch_max": 2.96453
+      },
+      "bow": {
+        "minimum_determinant": 0.89721,
+        "stretch_p995": 2.04226,
+        "stretch_max": 2.53919
+      },
+      "twist45": {
+        "minimum_determinant": 0.93839,
+        "stretch_p995": 2.16895,
+        "stretch_max": 2.70818
+      },
+      "look_up": {
+        "minimum_determinant": 0.92483,
+        "stretch_p995": 1.6257,
+        "stretch_max": 1.80207
+      }
+    }
+  },
+  {
+    "file": "LOD0/naiwa_naidou.glb",
+    "poses": {
+      "lean": {
+        "minimum_determinant": 0.95315,
+        "stretch_p995": 1.2416,
+        "stretch_max": 1.69917
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.51872,
+        "stretch_max": 2.7767
+      },
+      "seat": {
+        "minimum_determinant": 0.81422,
+        "stretch_p995": 1.82979,
+        "stretch_max": 2.69241
+      },
+      "squat": {
+        "minimum_determinant": 0.70254,
+        "stretch_p995": 1.76652,
+        "stretch_max": 2.83878
+      },
+      "twist45": {
+        "minimum_determinant": 0.85356,
+        "stretch_p995": 1.3741,
+        "stretch_max": 1.488
+      },
+      "look_up": {
+        "minimum_determinant": 0.92522,
+        "stretch_p995": 1.50875,
+        "stretch_max": 1.62772
+      }
+    }
+  },
+  {
+    "file": "LOD0/naiwa_naifen.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.95852,
+        "stretch_p995": 1.13867,
+        "stretch_max": 1.68339
+      },
+      "A": {
+        "minimum_determinant": 0.99153,
+        "stretch_p995": 1.06021,
+        "stretch_max": 1.31951
+      },
+      "reach": {
+        "minimum_determinant": 0.8493,
+        "stretch_p995": 1.25632,
+        "stretch_max": 2.2404
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75078,
+        "stretch_p995": 1.63568,
+        "stretch_max": 2.11986
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.65311,
+        "stretch_max": 2.82077
+      },
+      "seat": {
+        "minimum_determinant": 0.81422,
+        "stretch_p995": 1.92374,
+        "stretch_max": 2.73446
+      },
+      "squat": {
+        "minimum_determinant": 0.70254,
+        "stretch_p995": 1.81988,
+        "stretch_max": 2.89633
+      },
+      "twist45": {
+        "minimum_determinant": 0.95315,
+        "stretch_p995": 1.40723,
+        "stretch_max": 2.03272
+      },
+      "look_up": {
+        "minimum_determinant": 0.92586,
+        "stretch_p995": 1.47083,
+        "stretch_max": 1.64155
+      }
+    }
+  },
+  {
+    "file": "LOD0/naiwa_naishu.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.96636,
+        "stretch_p995": 1.10998,
+        "stretch_max": 1.75028
+      },
+      "A": {
+        "minimum_determinant": 0.99328,
+        "stretch_p995": 1.05339,
+        "stretch_max": 1.35415
+      },
+      "reach": {
+        "minimum_determinant": 0.92379,
+        "stretch_p995": 1.31506,
+        "stretch_max": 2.0876
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75169,
+        "stretch_p995": 1.61309,
+        "stretch_max": 2.3879
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.68183,
+        "stretch_max": 3.44549
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.96298,
+        "stretch_max": 3.32703
+      },
+      "squat": {
+        "minimum_determinant": 0.70255,
+        "stretch_p995": 2.03334,
+        "stretch_max": 3.57738
+      },
+      "twist45": {
+        "minimum_determinant": 0.95326,
+        "stretch_p995": 1.55725,
+        "stretch_max": 2.10119
+      },
+      "look_up": {
+        "minimum_determinant": 0.92425,
+        "stretch_p995": 1.47934,
+        "stretch_max": 1.71269
+      }
+    }
+  },
+  {
+    "file": "LOD0/naiwa_youth.glb",
+    "poses": {
+      "T": {
+        "minimum_determinant": 0.99894,
+        "stretch_p995": 1.02767,
+        "stretch_max": 1.20031
+      },
+      "A": {
+        "minimum_determinant": 0.97552,
+        "stretch_p995": 1.11845,
+        "stretch_max": 1.90171
+      },
+      "reach": {
+        "minimum_determinant": 0.95936,
+        "stretch_p995": 1.1581,
+        "stretch_max": 2.12719
+      },
+      "elbow120": {
+        "minimum_determinant": 0.75281,
+        "stretch_p995": 1.82476,
+        "stretch_max": 2.86618
+      },
+      "high_step": {
+        "minimum_determinant": 0.77597,
+        "stretch_p995": 1.64473,
+        "stretch_max": 3.00569
+      },
+      "seat": {
+        "minimum_determinant": 0.81423,
+        "stretch_p995": 1.92984,
+        "stretch_max": 2.90918
+      },
+      "squat": {
+        "minimum_determinant": 0.70254,
+        "stretch_p995": 1.86262,
+        "stretch_max": 3.07034
+      },
+      "twist45": {
+        "minimum_determinant": 0.95316,
+        "stretch_p995": 1.55951,
+        "stretch_max": 2.10714
+      },
+      "look_up": {
+        "minimum_determinant": 0.92522,
+        "stretch_p995": 1.4436,
+        "stretch_max": 1.67085
+      }
+    }
+  }
+]
