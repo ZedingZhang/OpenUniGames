@@ -1,0 +1,35 @@
+{
+  "actor": "naiwa_naidan",
+  "size": 1024,
+  "mask_size": 256,
+  "padding": 8,
+  "cage_offset": 0.00216,
+  "uv_before": {
+    "charts": 4,
+    "box_gap_pixels": 16.0,
+    "front_density_ratio": 1.264,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.65418
+  },
+  "uv_after": {
+    "charts": 4,
+    "box_gap_pixels": 16.0,
+    "front_density_ratio": 1.264,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.65418,
+    "overlapping_faces": 0
+  },
+  "covered_fraction": 0.657041,
+  "uv_texels": 688957,
+  "missed": 0,
+  "unfilled": 0,
+  "mask_mean": [
+    0.9948,
+    0.347,
+    0.5135,
+    0.1794
+  ],
+  "backfacing_texels": 0
+}

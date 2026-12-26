@@ -1,0 +1,26 @@
+| File | Variant | Bytes | Tris | Import ms | CPU pose ms | Decode ms |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| cat_inkwell | before | 844904 | 13790 | 101.013 | 0.406 | — |
+| cat_inkwell | source | 1380056 | 10848 | 41.395 | 0.406 | — |
+| cat_orange | before | 830752 | 13790 | 83.747 | 0.327 | — |
+| cat_orange | source | 1406632 | 10848 | 42.044 | 0.281 | — |
+| cat_snow | before | 912820 | 13790 | 109.456 | 0.58 | — |
+| cat_snow | source | 1455872 | 11328 | 50.456 | 0.465 | — |
+| cat_teal | before | 828680 | 13790 | 85.302 | 0.388 | — |
+| cat_teal | source | 1421456 | 10848 | 50.444 | 0.271 | — |
+| matcha_cat | before | 2609464 | 19700 | 120.89 | 0.715 | — |
+| matcha_cat | source | 1384828 | 10736 | 43.293 | 0.261 | — |
+| naiwa_classic | before | 2309056 | 21670 | 118.92 | 0.524 | — |
+| naiwa_classic | source | 1171932 | 9208 | 46.15 | 0.285 | — |
+| naiwa_dapper | before | 3262612 | 21670 | 154.562 | 0.436 | — |
+| naiwa_dapper | source | 1399212 | 10940 | 46.633 | 0.275 | — |
+| naiwa_naidan | before | 2037140 | 21670 | 115.446 | 0.415 | — |
+| naiwa_naidan | source | 1027628 | 9444 | 40.298 | 0.225 | — |
+| naiwa_naidou | before | 1135800 | 33936 | 159.913 | 0.596 | — |
+| naiwa_naidou | source | 1140408 | 10936 | 83.436 | 0.508 | — |
+| naiwa_naifen | before | 2389068 | 21670 | 125.276 | 0.449 | — |
+| naiwa_naifen | source | 1171000 | 9320 | 48.366 | 0.399 | — |
+| naiwa_naishu | before | 2301520 | 21670 | 114.56 | 0.369 | — |
+| naiwa_naishu | source | 1338552 | 10900 | 83.109 | 0.489 | — |
+| naiwa_youth | before | 1908300 | 21670 | 120.35 | 0.488 | — |
+| naiwa_youth | source | 1158512 | 9380 | 84.915 | 0.596 | — |

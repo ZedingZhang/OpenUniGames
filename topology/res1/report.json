@@ -1,0 +1,187 @@
+{
+  "blender": "5.3.1",
+  "lod": 1,
+  "platform": "webgl",
+  "assets": [
+    {
+      "file": "cat_inkwell.glb",
+      "metrics": {
+        "bytes": 415652,
+        "triangles": 4822,
+        "vertices": 2841,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 7.106955024482886e-10,
+        "height_m": 0.6800001263618469,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "cat_orange.glb",
+      "metrics": {
+        "bytes": 408860,
+        "triangles": 4822,
+        "vertices": 2841,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 8.82975292881838e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "cat_snow.glb",
+      "metrics": {
+        "bytes": 431248,
+        "triangles": 5102,
+        "vertices": 3027,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 3.536165138484648e-09,
+        "height_m": 0.6800001859664917,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "cat_teal.glb",
+      "metrics": {
+        "bytes": 420584,
+        "triangles": 4902,
+        "vertices": 2882,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 3.9186134337398926e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "matcha_cat.glb",
+      "metrics": {
+        "bytes": 406452,
+        "triangles": 4902,
+        "vertices": 2882,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 3.1612179540729812e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_classic.glb",
+      "metrics": {
+        "bytes": 343624,
+        "triangles": 4090,
+        "vertices": 2368,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": 6.108478167732301e-09,
+        "height_m": 0.9200000166893005,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_dapper.glb",
+      "metrics": {
+        "bytes": 420212,
+        "triangles": 4850,
+        "vertices": 2827,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": 1.8143680335924728e-08,
+        "height_m": 0.9400001764297485,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naidan.glb",
+      "metrics": {
+        "bytes": 359796,
+        "triangles": 4650,
+        "vertices": 2530,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": 0.0,
+        "height_m": 0.7200000286102295,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naidou.glb",
+      "metrics": {
+        "bytes": 404504,
+        "triangles": 5386,
+        "vertices": 2977,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -1.737164190274143e-08,
+        "height_m": 0.6200001239776611,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naifen.glb",
+      "metrics": {
+        "bytes": 354532,
+        "triangles": 4090,
+        "vertices": 2368,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -1.6535260272121377e-08,
+        "height_m": 0.9200000166893005,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naishu.glb",
+      "metrics": {
+        "bytes": 401360,
+        "triangles": 4902,
+        "vertices": 2882,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -8.018588459890452e-09,
+        "height_m": 0.7200000286102295,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_youth.glb",
+      "metrics": {
+        "bytes": 372212,
+        "triangles": 4170,
+        "vertices": 2409,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -4.080918358795316e-08,
+        "height_m": 0.7600000500679016,
+        "texture_px": 512
+      },
+      "defects": {},
+      "issues": []
+    }
+  ]
+}

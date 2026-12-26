@@ -1,0 +1,35 @@
+{
+  "actor": "naiwa_naifen",
+  "size": 1024,
+  "mask_size": 256,
+  "padding": 8,
+  "cage_offset": 0.00276,
+  "uv_before": {
+    "charts": 8,
+    "box_gap_pixels": 16.0,
+    "front_density_ratio": 1.273,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.77513
+  },
+  "uv_after": {
+    "charts": 8,
+    "box_gap_pixels": 16.0,
+    "front_density_ratio": 1.273,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.77513,
+    "overlapping_faces": 0
+  },
+  "covered_fraction": 0.780595,
+  "uv_texels": 818977,
+  "missed": 464,
+  "unfilled": 0,
+  "mask_mean": [
+    0.8872,
+    0.3511,
+    0.5238,
+    0.256
+  ],
+  "backfacing_texels": 619
+}
