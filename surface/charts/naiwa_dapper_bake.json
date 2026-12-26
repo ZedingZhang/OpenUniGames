@@ -1,0 +1,33 @@
+{
+  "actor": "naiwa_dapper",
+  "size": 1024,
+  "mask_size": 256,
+  "padding": 8,
+  "cage_offset": 0.00282,
+  "uv_before": {
+    "charts": 9,
+    "front_density_ratio": 1.173,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.86318
+  },
+  "uv_after": {
+    "charts": 9,
+    "front_density_ratio": 1.173,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.86318,
+    "overlapping_faces": 0
+  },
+  "covered_fraction": 0.867262,
+  "uv_texels": 913527,
+  "missed": 4137,
+  "unfilled": 0,
+  "mask_mean": [
+    0.7152,
+    0.3641,
+    0.5234,
+    0.2589
+  ],
+  "backfacing_texels": 988
+}

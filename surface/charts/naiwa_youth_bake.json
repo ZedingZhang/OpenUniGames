@@ -1,0 +1,33 @@
+{
+  "actor": "naiwa_youth",
+  "size": 1024,
+  "mask_size": 256,
+  "padding": 8,
+  "cage_offset": 0.00228,
+  "uv_before": {
+    "charts": 8,
+    "front_density_ratio": 1.248,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.76831
+  },
+  "uv_after": {
+    "charts": 8,
+    "front_density_ratio": 1.248,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.76831,
+    "overlapping_faces": 0
+  },
+  "covered_fraction": 0.774179,
+  "uv_texels": 811891,
+  "missed": 105,
+  "unfilled": 0,
+  "mask_mean": [
+    0.9279,
+    0.351,
+    0.5233,
+    0.2428
+  ],
+  "backfacing_texels": 0
+}

@@ -1,0 +1,134 @@
+{
+  "cat_inkwell": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "26304F",
+    "actual": "26304F",
+    "delta": 0,
+    "luminance": 0.0309,
+    "saturation": 0.519
+  },
+  "cat_orange": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "F69340",
+    "actual": "F69340",
+    "delta": 0,
+    "luminance": 0.4083,
+    "saturation": 0.7398
+  },
+  "cat_snow": {
+    "uv": [
+      0.31298828125,
+      0.87939453125
+    ],
+    "target": "FFF7F1",
+    "actual": "FFF7F1",
+    "delta": 0,
+    "luminance": 0.9413,
+    "saturation": 0.0549
+  },
+  "cat_teal": {
+    "uv": [
+      0.36376953125,
+      0.89013671875
+    ],
+    "target": "63C9C4",
+    "actual": "64C9C3",
+    "delta": 1,
+    "luminance": 0.4842,
+    "saturation": 0.5025
+  },
+  "matcha_cat": {
+    "uv": [
+      0.25439453125,
+      0.86767578125
+    ],
+    "target": "B0D190",
+    "actual": "AFD08F",
+    "delta": 1,
+    "luminance": 0.5621,
+    "saturation": 0.3125
+  },
+  "naiwa_classic": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "F3AF37",
+    "actual": "F3AF37",
+    "delta": 0,
+    "luminance": 0.4999,
+    "saturation": 0.7737
+  },
+  "naiwa_dapper": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "F8B545",
+    "actual": "F8B545",
+    "delta": 0,
+    "luminance": 0.5343,
+    "saturation": 0.7218
+  },
+  "naiwa_naidan": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "FFD065",
+    "actual": "FFD065",
+    "delta": 0,
+    "luminance": 0.6731,
+    "saturation": 0.6039
+  },
+  "naiwa_naidou": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "FFDA46",
+    "actual": "FFDA46",
+    "delta": 0,
+    "luminance": 0.7185,
+    "saturation": 0.7255
+  },
+  "naiwa_naifen": {
+    "uv": [
+      0.31298828125,
+      0.56689453125
+    ],
+    "target": "F889A6",
+    "actual": "F889A6",
+    "delta": 0,
+    "luminance": 0.406,
+    "saturation": 0.4476
+  },
+  "naiwa_naishu": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "F9C841",
+    "actual": "F9C841",
+    "delta": 0,
+    "luminance": 0.6183,
+    "saturation": 0.739
+  },
+  "naiwa_youth": {
+    "uv": [
+      0.27978515625,
+      0.83056640625
+    ],
+    "target": "FFD17C",
+    "actual": "FFD17C",
+    "delta": 0,
+    "luminance": 0.6832,
+    "saturation": 0.5137
+  }
+}

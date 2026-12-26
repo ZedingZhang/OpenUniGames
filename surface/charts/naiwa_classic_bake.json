@@ -1,0 +1,33 @@
+{
+  "actor": "naiwa_classic",
+  "size": 1024,
+  "mask_size": 256,
+  "padding": 8,
+  "cage_offset": 0.00276,
+  "uv_before": {
+    "charts": 8,
+    "front_density_ratio": 1.267,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.77363
+  },
+  "uv_after": {
+    "charts": 8,
+    "front_density_ratio": 1.267,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.77363,
+    "overlapping_faces": 0
+  },
+  "covered_fraction": 0.777959,
+  "uv_texels": 817374,
+  "missed": 1625,
+  "unfilled": 0,
+  "mask_mean": [
+    0.8916,
+    0.3511,
+    0.5236,
+    0.2522
+  ],
+  "backfacing_texels": 921
+}

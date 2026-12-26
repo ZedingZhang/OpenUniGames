@@ -1,0 +1,187 @@
+{
+  "blender": "5.3.1",
+  "lod": 0,
+  "platform": "desktop",
+  "assets": [
+    {
+      "file": "cat_inkwell.glb",
+      "metrics": {
+        "bytes": 999840,
+        "triangles": 10848,
+        "vertices": 6054,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -8.600551382187405e-10,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "cat_orange.glb",
+      "metrics": {
+        "bytes": 1018544,
+        "triangles": 10848,
+        "vertices": 6054,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 3.5470986148311567e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "cat_snow.glb",
+      "metrics": {
+        "bytes": 1055308,
+        "triangles": 11328,
+        "vertices": 6362,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": 5.680602654933864e-10,
+        "height_m": 0.6800001859664917,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "cat_teal.glb",
+      "metrics": {
+        "bytes": 1042572,
+        "triangles": 10848,
+        "vertices": 6054,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -3.503867418430673e-09,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "matcha_cat.glb",
+      "metrics": {
+        "bytes": 1003948,
+        "triangles": 10736,
+        "vertices": 5997,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -1.2226978540752498e-08,
+        "height_m": 0.6800001263618469,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_classic.glb",
+      "metrics": {
+        "bytes": 813684,
+        "triangles": 9208,
+        "vertices": 5082,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -1.3268488530115974e-09,
+        "height_m": 0.9200000166893005,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_dapper.glb",
+      "metrics": {
+        "bytes": 1002512,
+        "triangles": 10940,
+        "vertices": 6065,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": 1.323695819621662e-08,
+        "height_m": 0.9400001764297485,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naidan.glb",
+      "metrics": {
+        "bytes": 668036,
+        "triangles": 9444,
+        "vertices": 5003,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": 0.0,
+        "height_m": 0.7200000286102295,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naidou.glb",
+      "metrics": {
+        "bytes": 769428,
+        "triangles": 10936,
+        "vertices": 5869,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -2.632478768305191e-08,
+        "height_m": 0.6200001239776611,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naifen.glb",
+      "metrics": {
+        "bytes": 813624,
+        "triangles": 9320,
+        "vertices": 5139,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -3.7541873609825416e-08,
+        "height_m": 0.9200000762939453,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_naishu.glb",
+      "metrics": {
+        "bytes": 947412,
+        "triangles": 10900,
+        "vertices": 6084,
+        "draws": 1,
+        "joints": 33,
+        "min_y_m": -1.2414934857929438e-08,
+        "height_m": 0.7200000286102295,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    },
+    {
+      "file": "naiwa_youth.glb",
+      "metrics": {
+        "bytes": 792392,
+        "triangles": 9380,
+        "vertices": 5166,
+        "draws": 1,
+        "joints": 30,
+        "min_y_m": -5.026979721378666e-08,
+        "height_m": 0.7600000500679016,
+        "texture_px": 1024
+      },
+      "defects": {},
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "actor": "matcha_cat",
+  "size": 1024,
+  "mask_size": 256,
+  "padding": 8,
+  "cage_offset": 0.00204,
+  "uv_before": {
+    "charts": 11,
+    "front_density_ratio": 1.257,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.8573
+  },
+  "uv_after": {
+    "charts": 11,
+    "front_density_ratio": 1.257,
+    "collapsed_triangles": 0,
+    "edge_pixels": 8.0,
+    "triangle_area": 0.8573,
+    "overlapping_faces": 0
+  },
+  "covered_fraction": 0.857747,
+  "uv_texels": 907139,
+  "missed": 7726,
+  "unfilled": 0,
+  "mask_mean": [
+    0.8323,
+    0.5099,
+    0.5287,
+    0.2382
+  ],
+  "backfacing_texels": 579
+}
